@@ -231,7 +231,7 @@ button { cursor: pointer; }
     z-index: -1;
     inset-block: 0;
     width: min(17vw, 230px);
-    background-image: url("/images/banners/custom.webp");
+    background-image: var(--custom-banner-image);
     background-repeat: no-repeat;
     background-size: auto 155%;
   }
