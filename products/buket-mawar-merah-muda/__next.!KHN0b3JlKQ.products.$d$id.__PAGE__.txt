@@ -1,0 +1,33 @@
+2:"$Sreact.fragment"
+3:"/Florist/_next/static/chunks/3qfy96eoyh-ek.js"
+4:"/Florist/_next/static/chunks/0h8e6qndexjxa.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+f:"/Florist/_next/static/chunks/2ktj7w_wtbvw1.js"
+10:I[22016,["$3","$4","$f"],""]
+11:I[5500,["$3","$4","$f"],"Image"]
+12:I[36012,["$3","$4","$f"],"AddToCart"]
+13:I[97367,["$3","$4"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$3","$4"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$3","$4"],"$19"]
+8:X
+8:C
+9:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"inner-page","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Lokasi halaman","children":[["$","$L10",null,{"href":"/products","children":"Katalog"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","$L10",null,{"href":"/products?category=buket-bunga","children":"Buket Bunga"}]]}],["$","div",null,{"className":"detail-layout","children":[["$","div",null,{"className":"detail-photo","children":["$","$L11",null,{"src":"/Florist/images/categories/buket-bunga.webp","alt":"Buket Mawar Merah Muda","fill":true,"sizes":"(max-width: 720px) 92vw, 48vw","preload":true}]}],["$","div",null,{"children":[["$","h1",null,{"className":"page-title","children":"Buket Mawar Merah Muda"}],["$","p",null,{"className":"price","children":"Rp 325.000"}],["$","p",null,{"children":["Buket mawar merah muda dengan balutan senada, untuk hari jadi, ulang tahun, atau sekadar menyampaikan perhatian."," Anda bisa menambahkan ucapan dan memilih tanggal pengiriman saat memesan."]}],["$","div",null,{"className":"inline-actions","children":[["$","$L12",null,{"product":{"id":"buket-mawar-merah-muda","name":"Buket Mawar Merah Muda","price":325000,"category":"buket-bunga","image":"/Florist/images/categories/buket-bunga.webp","description":"Buket mawar merah muda dengan balutan senada, untuk hari jadi, ulang tahun, atau sekadar menyampaikan perhatian."}}],["$","$L10",null,{"className":"button","href":"/checkout?product=buket-mawar-merah-muda","children":"Beli Sekarang"}]]}]]}]]}]]}],[["$","script","script-0",{"src":"/Florist/_next/static/chunks/2ktj7w_wtbvw1.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"id","t":"d","k":"buket-mawar-merah-muda","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"products","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+1:[["children",{"s":"(store)","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Buket Mawar Merah Muda | Christa Florist Manado"}],["$","meta","1",{"name":"description","content":"Buket mawar merah muda dengan balutan senada, untuk hari jadi, ulang tahun, atau sekadar menyampaikan perhatian."}]]}]}],null]}],null]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"gTBgegLSra_lZkbLSx71A"}
+15:null
+1d:true
+9:300
+9:C
+1c:0
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+16:"$undefined"
