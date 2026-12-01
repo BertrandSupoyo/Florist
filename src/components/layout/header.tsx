@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Form from "next/form";
 import { usePathname } from "next/navigation";
 import { ChevronDown, MapPin, MessageCircle, Phone, Search, ShoppingBag } from "lucide-react";
 import { Brand } from "./brand";
@@ -40,10 +41,10 @@ export function Header() {
           <Link href="/custom-order" aria-current={pathname === "/custom-order" ? "page" : undefined}>Custom Order</Link>
           <Link href="/about" aria-current={pathname === "/about" ? "page" : undefined}>Tentang Kami</Link>
         </nav>
-        <form className="search" action="/products" role="search">
+        <Form className="search" action="/products" role="search">
           <input name="q" type="search" aria-label="Cari produk" placeholder="Cari produk, acara, atau ucapan..." />
           <button aria-label="Cari"><Search size={16} /></button>
-        </form>
+        </Form>
         <Link href="/cart" className="cart-link" aria-label={"Keranjang, " + count + " produk"}>
           <ShoppingBag size={26} strokeWidth={1.35} /><span suppressHydrationWarning>{count}</span>
         </Link>

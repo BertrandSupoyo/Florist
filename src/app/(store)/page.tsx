@@ -1,8 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
+import type { CSSProperties } from "react";
 import { Armchair, CheckCircle2, Flower2, Gift, HeartHandshake, Leaf, MessageCircle, ShieldCheck, Timer, Truck, Flower } from "lucide-react";
 import { categories, products } from "@/data/catalog";
 import { ProductCard } from "@/components/products/product-card";
+import { publicPath } from "@/lib/paths";
 
 const benefits = [
   { icon: Truck, title: "Gratis Ongkir*", text: "Area Manado" },
@@ -17,7 +19,7 @@ export default function HomePage() {
     <>
       <section className="hero">
         <div className="hero-photo">
-          <Image src="/images/banners/hero.webp" alt="Papan bunga Selamat & Sukses dengan rangkaian bunga kuning dan putih" fill sizes="(max-width: 720px) 100vw, 62vw" preload />
+          <Image src={publicPath("/images/banners/hero.webp")} alt="Papan bunga Selamat & Sukses dengan rangkaian bunga kuning dan putih" fill sizes="(max-width: 720px) 100vw, 62vw" preload />
         </div>
         <div className="shell hero-inner">
           <div className="hero-copy">
@@ -61,7 +63,7 @@ export default function HomePage() {
         </section>
       </div>
 
-      <section className="custom-banner">
+      <section className="custom-banner" style={{ "--custom-banner-image": `url(${publicPath("/images/banners/custom.webp")})` } as CSSProperties}>
         <div className="shell custom-banner-inner">
           <div>
             <p className="eyebrow">Custom Order</p>

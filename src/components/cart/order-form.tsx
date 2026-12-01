@@ -2,16 +2,20 @@
 
 import Link from "next/link";
 import { MessageCircle } from "lucide-react";
-import { useState, type FormEvent } from "react";
+import { useState, useSyncExternalStore, type FormEvent } from "react";
 import { formatPrice, whatsappLink } from "@/lib/shop";
 import { categories, type Product } from "@/data/catalog";
 import { cartItems, useCart } from "@/store/cart";
 
 const manadoDate = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Makassar", year: "numeric", month: "2-digit", day: "2-digit" });
+const subscribeToDate = () => () => {};
+const getDeliveryDate = () => manadoDate.format(new Date());
+const getPrerenderedDate = () => "";
 
 export function OrderForm({ product, custom = false }: { product?: Product; custom?: boolean }) {
   const quantities = useCart((state) => state.quantities);
   const [draft, setDraft] = useState("");
+  const deliveryDate = useSyncExternalStore(subscribeToDate, getDeliveryDate, getPrerenderedDate);
   const items = product ? [{ product, quantity: 1 }] : cartItems(quantities);
   const total = items.reduce((sum, { product, quantity }) => sum + product.price * quantity, 0);
 
@@ -48,7 +52,7 @@ export function OrderForm({ product, custom = false }: { product?: Product; cust
           </>
         )}
         <label className="field">Nama pemesan<input name="name" autoComplete="name" required maxLength={100} /></label>
-        <label className="field">Tanggal pengiriman<input name="date" type="date" min={manadoDate.format(new Date())} required /></label>
+        <label className="field">Tanggal pengiriman<input name="date" type="date" min={deliveryDate || undefined} required /></label>
         <label className="field">Alamat pengiriman<textarea name="address" autoComplete="street-address" rows={2} required maxLength={350} /></label>
         <label className="field">Ucapan atau catatan (opsional)<textarea name="message" rows={3} maxLength={500} placeholder="Tulis ucapan dan nama pengirim" /></label>
         <button className="button" type="submit">Siapkan Pesan</button>
